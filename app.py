@@ -139,6 +139,7 @@ HTML = """
 <footer>
     <p>Developed using Python Flask | Hosted on a PaaS Platform</p>
     <p>Sample data for educational demonstration only.</p>
+    <p>Student: Rajeev Rajput | BCA 4th Semester</p>
 </footer>
 
 </body>
